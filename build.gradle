@@ -32,7 +32,7 @@ repositories {
 }
 
 dependencies {
-  implementation 'org.apache.groovy:groovy-all:5.1.3'
+  implementation 'org.apache.groovy:groovy-all:6.0.2'
   // This dependency is used by the application.
   implementation 'com.google.guava:guava:33.8.0-jre'
   implementation 'net.jthink:jaudiotagger:3.0.1'
@@ -45,7 +45,7 @@ dependencies {
   testRuntimeOnly 'org.junit.platform:junit-platform-launcher'
 
   codenarc('org.codenarc:CodeNarc:4.0.0')
-  codenarc('org.apache.groovy:groovy-all:5.1.3')
+  codenarc('org.apache.groovy:groovy-all:6.0.2')
 }
 
 // Apply a specific Java toolchain to ease working on different environments.
